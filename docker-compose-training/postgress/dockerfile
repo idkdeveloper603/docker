@@ -1,0 +1,7 @@
+FROM postgres:16-alpine
+
+ENV POSTGRES_DB=pgDb
+ENV POSTGRES_USER=pguser
+ENV POSTGRES_PASSWORD=pgpass
+
+COPY init.sql /docker-entrypoint-initdb.d/
